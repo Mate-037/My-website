@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../_data_types"
+		},
+		{
+			"path": "../types"
+		},
+		{
+			"path": "../dorine"
+		},
+		{
+			"path": "../qr_code"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "my_website"
+	}
+}
